@@ -1,0 +1,5 @@
+DerivedData/
+.tmp-icon-render/
+*.xcuserstate
+xcuserdata/
+.DS_Store

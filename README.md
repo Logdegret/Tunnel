@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 Tunnel
+=======
+# Tunnel
+>>>>>>> 8b79a8e (Initial commit)
 
 Tunnel is a native macOS focus app that temporarily blocks distracting apps and websites. Choose what you want to block, set a timer, and start a locked focus session from the main window or the menu bar.
 
@@ -60,3 +64,10 @@ Tunnel works locally on your Mac. The current app does not send the selected app
 - Websites using alternate domains may require each domain to be entered separately.
 - Tunnel discovers apps in `/Applications`, `/System/Applications`, and the current user's `Applications` folder.
 - A user with administrator access can manually reverse hosts-file changes or otherwise bypass local blocking.
+<<<<<<< HEAD
+=======
+
+## License
+
+No license has been specified yet. All rights are reserved unless a license file is added to the repository.
+>>>>>>> 8b79a8e (Initial commit)
